@@ -5,6 +5,10 @@
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-336791?logo=postgresql&logoColor=white)](https://www.postgresql.org/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.36%2B-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
 [![Pytest](https://img.shields.io/badge/Tested_with-pytest-0A9EDC?logo=pytest&logoColor=white)](https://docs.pytest.org/)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Streamlit_Cloud-FF4B4B?logo=streamlit&logoColor=white)](https://yyw-ops-analytics.streamlit.app/)
+
+> 🌐 **在线交互演示 (Live Demo)**：https://yyw-ops-analytics.streamlit.app/  
+> 🔐 **演示账号**：管理员（读写）`admin` / `admin123` ｜ 分析师（只读）`analyst` / `analyst123`
 
 > 一套面向增长与电商运营场景的**全栈数据工程闭环平台**：上传或接入多渠道业务数据后，自动完成**三阶段数据清洗审计、统一口径指标计算、多维交互可视化看板、同比环比/阈值/Z-Score 智能异常检测**，并基于定时调度自动产出**绑定数据快照哈希的可追溯 Markdown/PDF 周报**与邮件/Webhook 推送。
 
